@@ -1,0 +1,4 @@
+# Kızma! — Android test projesi
+Bu proje kullanıcının mevcut web oyununu Android WebView içinde açar. Android katmanında reklam, satın alma, Google giriş SDK'sı, konum, fotoğraf veya mikrofon izni yoktur; yalnızca internet izni vardır. Online oyun için site depolaması ve ilk taraf çerezleri etkin bırakıldı. Sunucu ve web sayfasının veri davranışı ayrıca doğrulanmalıdır. Geçici özgün zar simgesi kullanılmıştır.
+ZIP içindeki dosyaları (gizli .github dahil) depo köküne çıkarın. ZIP dosyasının kendisini değil, içeriğini depoya yükleyin.
+GitHub Actions → Kizma Android test APK → Run workflow. Başarılı koşudan Kizma-APK yapıtını indirin ve ZIP içindeki APK'yı cihazda test edin. Bu bir test projesidir; henüz derlenmedi, cihazda denenmedi, Google Play'e gönderilmemelidir. Sürüm kodu 2 örnektir, yayın öncesi eski sürüm ve imza kontrol edilmelidir.
